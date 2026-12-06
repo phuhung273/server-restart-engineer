@@ -46,7 +46,7 @@
 		"@astrojs/tailwind": "6.0.2",
 		"@pagefind/default-ui": "^1.6.0",
 		"@tailwindcss/typography": "0.5.20",
-		"@tinacms/cli": "^4.0.4",
+		"@tinacms/cli": "^4.0.5",
 		"@typescript-eslint/parser": "^8.73.0",
 		"clsx": "2.1.1",
 		"cypress": "^16.4.0",
